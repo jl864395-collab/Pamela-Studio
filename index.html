@@ -87,6 +87,28 @@ if ("serviceWorker" in navigator) {
 </main>
 function validarFechaCita() {
   const campo = document.getElementById("fechaCita");
+
+  if (!campo.value) return;
+
+  const fecha = new Date(campo.value + "T12:00:00");
+  const ahora = new Date();
+
+  const manana = new Date();
+  manana.setDate(manana.getDate() + 1);
+  manana.setHours(0, 0, 0, 0);
+
+  if (fecha.getDay() === 0) {
+    alert("Los domingos Pamela Studio permanece cerrado.");
+    campo.value = "";
+    return;
+  }
+
+  if (fecha < manana) {
+    alert("Las citas deben reservarse con al menos 24 horas de anticipación.");
+    campo.value = "";
+  }
+}
+  const campo = document.getElementById("fechaCita");
   const fecha = new Date(campo.value + "T12:00:00");
 
   if (!campo.value) return;
