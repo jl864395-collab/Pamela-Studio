@@ -84,6 +84,7 @@ if ("serviceWorker" in navigator) {
 <a href="https://script.google.com/macros/s/AKfycbwDMCCmb-QBhfrMtf9QQEy8bO8WDXYbwXguTvJT_Yedn4AuaKF79YZ1yMineBAifRDo/exec" target="_blank">💎 Consultar mis puntos VIP</a>
 <a href="#" onclick="alert('Próximamente')">💗 Mis citas</a>
 <a href="#" onclick="alert('Próximamente')">👤 Mi cuenta</a>
+
 </main>
 <script>
 function validarFechaCita() {
@@ -92,11 +93,6 @@ function validarFechaCita() {
   if (!campo.value) return;
 
   const fecha = new Date(campo.value + "T12:00:00");
-  const ahora = new Date();
-
-  const manana = new Date();
-  manana.setDate(manana.getDate() + 1);
-  manana.setHours(0, 0, 0, 0);
 
   if (fecha.getDay() === 0) {
     alert("Los domingos Pamela Studio permanece cerrado.");
@@ -104,18 +100,25 @@ function validarFechaCita() {
     return;
   }
 
-  if (fecha < manana) {
+  const minimo = new Date();
+  minimo.setHours(minimo.getHours() + 24);
+
+  const seleccionada = new Date(campo.value + "T12:00:00");
+
+  if (seleccionada < minimo) {
     alert("Las citas deben reservarse con al menos 24 horas de anticipación.");
     campo.value = "";
   }
-  
+}
+
 function mostrarReservas() {
   document.getElementById("reservas").style.display = "block";
   document.getElementById("reservas").scrollIntoView({
     behavior: "smooth"
   });
 }
-</script></body>
+</script>
+</body>
 </html>
   ];
 }
