@@ -64,7 +64,14 @@ if ("serviceWorker" in navigator) {
 <a href="#" onclick="alert('Próximamente')">💗 Mis citas</a>
 <a href="#" onclick="alert('Próximamente')">👤 Mi cuenta</a>
 </main>
-</body>
+<script>
+function mostrarReservas() {
+  document.getElementById("reservas").style.display = "block";
+  document.getElementById("reservas").scrollIntoView({
+    behavior: "smooth"
+  });
+}
+</script></body>
 </html>
   ];
 }
