@@ -32,6 +32,33 @@ if ("serviceWorker" in navigator) {
 <p>Tu belleza, nuestra pasión</p>
 </header>
 <main>
+  <section id="reservas" style="display:none;">
+  <h2>📅 Agenda tu cita</h2>
+  <p>Bienvenida a Pamela Studio VIP</p>
+
+  <input id="nombreCita" placeholder="Nombre completo">
+  <input id="telefonoCita" placeholder="Número de teléfono">
+
+  <select id="servicioCita">
+    <option value="">Selecciona tu servicio</option>
+  </select>
+
+  <input id="fechaCita" type="date">
+  <select id="horaCita">
+    <option value="">Selecciona una hora</option>
+  </select>
+
+  <select id="bancoCita">
+    <option value="">Selecciona tu banco</option>
+    <option value="BAC">BAC</option>
+    <option value="LAFISE">LAFISE</option>
+  </select>
+
+  <input id="comprobanteCita" type="file" accept="image/*">
+
+  <p>Depósito obligatorio: C$100</p>
+  <button onclick="enviarSolicitudCita()">Solicitar cita</button>
+</section>
 <a href="https://script.google.com/macros/s/AKfycbwDMCCmb-QBhfrMtf9QQEy8bO8WDXYbwXguTvJT_Yedn4AuaKF79YZ1yMineBAifRDo/exec" target="_blank">📅 Agendar una cita</a>
 <a href="https://script.google.com/macros/s/AKfycbwDMCCmb-QBhfrMtf9QQEy8bO8WDXYbwXguTvJT_Yedn4AuaKF79YZ1yMineBAifRDo/exec" target="_blank">💎 Consultar mis puntos VIP</a>
 <a href="#" onclick="alert('Próximamente')">💗 Mis citas</a>
