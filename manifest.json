@@ -1,0 +1,10 @@
+
+{
+  "name": "Pamela Studio VIP",
+  "short_name": "Pamela VIP",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fff7f8",
+  "theme_color": "#d98ca5",
+  "description": "Aplicación VIP de Pamela Studio Salón y Academia"
+}
