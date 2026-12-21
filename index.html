@@ -15,6 +15,16 @@ main{max-width:420px;margin:30px auto;padding:15px}
 a{display:block;background:white;padding:20px;margin:15px 0;border:1px solid #f0d5de;border-radius:15px;color:#744958;text-decoration:none;font-size:17px;font-weight:bold}
 </style>
 </head>
+
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js")
+      .then(() => console.log("Pamela Studio VIP lista"))
+      .catch(error => console.log("Error:", error));
+  });
+}
+</script>
 <body>
 <header>
 <h1>🌸 Pamela Studio VIP</h1>
