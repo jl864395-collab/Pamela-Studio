@@ -1,6 +1,5 @@
 
-const CACHE_NAME = "pamela-vip-v1";
-
+const CACHE_NAME = "pamela-estudio-v2";
 self.addEventListener("install", event => {
   event.waitUntil(
     caches.open(CACHE_NAME).then(cache =>
